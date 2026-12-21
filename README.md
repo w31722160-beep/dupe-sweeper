@@ -1,5 +1,7 @@
 # dupe-sweeper
 
+By William Lovequist
+
 Find duplicate files safely. Python 3.8+, no dependencies.
 
 ```bash
